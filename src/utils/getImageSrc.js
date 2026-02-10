@@ -1,16 +1,16 @@
 // Finds the src of a fruit image with it's slug
 function getImageSrc(slug) {
+  let path = "";
   if (slug === "kiwi") {
-    return "/images/kiwi-fruit.png";
+    path = "images/kiwi-fruit.png";
+  } else if (slug === "pumpkin") {
+    path = "images/jack-o-lantern.png";
+  } else {
+    path = `images/${slug}.png`;
   }
 
-  if (slug === "pumpkin") {
-    return "/images/jack-o-lantern.png";
-  }
-
-  const imageSrc = `/images/${slug}.png`;
-
-  return imageSrc;
+  const base = import.meta.env.BASE_URL || "/";
+  return `${base}${path}`;
 }
 
 // Example:

@@ -37,7 +37,9 @@ const Router = () => {
         },
       ],
     },
-  ]);
+  ], {
+    basename: "/fruits-store-main/",
+  });
 
   return <RouterProvider router={router} />;
 };
